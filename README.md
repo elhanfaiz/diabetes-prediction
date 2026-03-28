@@ -1,13 +1,19 @@
-#  Diabetes Prediction Machine Learning Project
+# 🩺 Diabetes Prediction Machine Learning Project
+
+## Live Demo
+https://xghybmptkwanujxwlduotp.streamlit.app/
+
+---
 
 ##  Overview
-This project focuses on analyzing the diabetes dataset and building machine learning models to predict disease progression. It demonstrates the complete data science workflow, including data exploration, visualization, model training, and evaluation.
+This project focuses on predicting diabetes disease progression using machine learning models. It demonstrates a complete data science workflow including data analysis, visualization, model training, and evaluation.
+
+---
 
 ##  Dataset
-The dataset used in this project is the built-in diabetes dataset from Scikit-learn.
+The project uses the built-in **Scikit-learn diabetes dataset**, which includes medical features of patients and a target variable representing disease progression after one year.
 
-- Contains medical features of patients  
-- Target variable represents disease progression after one year  
+---
 
 ##  Technologies Used
 - Python  
@@ -17,6 +23,8 @@ The dataset used in this project is the built-in diabetes dataset from Scikit-le
 - Seaborn  
 - Scikit-learn  
 
+---
+
 ##  Project Workflow
 
 ### 1. Data Loading
@@ -24,51 +32,39 @@ The dataset used in this project is the built-in diabetes dataset from Scikit-le
 - Converted into a Pandas DataFrame  
 
 ### 2. Exploratory Data Analysis (EDA)
-- Checked dataset shape, structure, and summary statistics  
-- Identified feature distributions and relationships  
+- Dataset overview and statistics  
+- Feature relationships analysis  
 
 ### 3. Data Visualization
 - Correlation heatmap  
-- Target distribution plot  
-- Scatter plot (BMI vs Target)  
+- Target distribution  
+- BMI vs Target scatter plot  
 
 ### 4. Model Building
-Two models were trained:
-
+Two regression models were trained:
 - Linear Regression  
-- Random Forest  
+- Random Forest Regressor  
 
 ### 5. Model Evaluation
-- Evaluated models using R² Score  
+- Evaluated using **R² Score**  
 - Compared performance of both models  
 
 ### 6. Feature Importance
-- Used Random Forest to identify important features  
-- Found key variables influencing diabetes progression  
+- Identified most important features using Random Forest  
+- BMI found to be the most influential factor  
 
-##  Key Insights
-- BMI is the most important feature affecting diabetes progression  
-- Linear relationships exist in the dataset  
-- Linear Regression outperformed Random Forest  
+---
+
+## Key Insights
+- BMI is the most important feature  
+- Dataset shows strong linear relationships  
+- Linear Regression performed better than Random Forest  
+
+---
 
 ##  Results
-- Linear Regression provided better prediction accuracy  
-- Random Forest helped in understanding feature importance  
+- Linear Regression achieved the best R² score  
+- Random Forest helped in feature interpretation  
 
-##  Project Structure
-Diabetes_ML.ipynb   # Main notebook with full implementation  
-README.md           # Project documentation  
+---
 
-##  Conclusion
-This project demonstrates:
-- Data preprocessing and analysis  
-- Visualization techniques  
-- Machine learning model implementation  
-- Model evaluation and interpretation  
-
-It is a great beginner-friendly project for understanding regression problems in machine learning.
-
-## Future Improvements
-- Hyperparameter tuning  
-- Try advanced models (XGBoost, Gradient Boosting)  
-- Deploy model using Flask or Streamlit  
